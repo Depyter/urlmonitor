@@ -1,0 +1,18 @@
+# to be used only for local dev
+services:
+  db:
+    image: postgres
+    restart: unless-stopped
+
+    environment:
+      POSTGRES_PASSWORD: user
+      POSTGRES_DB: urlmonitor
+      POSTGRES_USER: user
+
+    volumes:
+      - pgdata:/var/lib/postgresql
+    ports:
+      - 6969:5432
+
+volumes:
+  pgdata:
