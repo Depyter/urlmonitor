@@ -1,0 +1,17 @@
+{
+  "name": "urlmonitor",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev:frontend": "bun --cwd=./frontend run dev ",
+    "dev:backend": "dotnet run --project backend",
+    "dev": "bun run --parallel dev:frontend dev:backend"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  }
+}
