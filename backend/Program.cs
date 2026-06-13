@@ -1,4 +1,5 @@
-using backend;
+using backend.Contexts;
+using backend.Models;
 using Microsoft.AspNetCore.Diagnostics;
 using Microsoft.EntityFrameworkCore;
 using Npgsql;
@@ -46,7 +47,7 @@ app.UseExceptionHandler(errorApp =>
 
 app.MapPost("/api/monitor", async (MonitorDTO monitor, StatusMonitorContext db, CancellationToken ct) =>
 {
-    var newMonitor = new backend.Monitors
+    var newMonitor = new Monitors
     {
         Url = monitor.Url,
         AddedAt = monitor.AddedAt

@@ -1,17 +1,11 @@
 using System.ComponentModel.DataAnnotations;
-using Microsoft.EntityFrameworkCore;
 
-namespace backend;
-
-public class StatusMonitorContext(DbContextOptions<StatusMonitorContext> options) : DbContext(options)
-{
-    public DbSet<Monitors> Monitors { get; set; }
-    public DbSet<LogMonitor> LogMonitors { get; set; }
-}
+namespace backend.Models;
 
 public class Monitors
 {
     [Key]
+    [MaxLength(100)]
     public string Url { get; set; } = "";
     public DateTime AddedAt { get; set; }
 }

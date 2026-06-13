@@ -6,10 +6,12 @@
   "scripts": {
     "dev:frontend": "bun --cwd=./frontend run dev ",
     "dev:backend": "dotnet run --project backend",
-    "dev": "bun run --parallel dev:frontend dev:backend"
+    "dev": "bun run --parallel dev:frontend dev:backend",
+    "api:gen": "orval"
   },
   "devDependencies": {
-    "@types/bun": "latest"
+    "@types/bun": "latest",
+    "orval": "^8.17.0"
   },
   "peerDependencies": {
     "typescript": "^5"
